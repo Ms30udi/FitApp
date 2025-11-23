@@ -15,6 +15,7 @@ class Client extends Model
         'sex',
         'phone',
         'address',
+        'photo',
         'sport_type',
         'membership_duration_months',
         'membership_start_date',

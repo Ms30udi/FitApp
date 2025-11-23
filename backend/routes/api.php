@@ -43,6 +43,8 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::middleware('role:superadmin,admin')->group(function () {
     Route::apiResource('clients', ClientController::class);
     Route::post('clients/{id}/renew', [ClientController::class, 'renew']);
+    Route::post('clients/{id}/photo', [ClientController::class, 'uploadPhoto']);
+    Route::delete('clients/{id}/photo', [ClientController::class, 'deletePhoto']);
     });
 
     // Dashboard routes (only superadmin)
